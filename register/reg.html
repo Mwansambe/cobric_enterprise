@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Register Form</title>
+    <style>
+        /* Your CSS styles here */ 
+    </style>
+    <link rel="stylesheet" href="r.css"> 
+</head>
+<body id="q12">
+    <span style="margin: 250px; background-color: black;" id="hhhh"><h1><b>WELCOME QUICK SHOPPING</b></h1></span>
+    <div class="group">
+        <div class="container">
+            <h2>Please choose an option below</h2>
+            <div class="radio-container">
+                <input type="radio" id="login" name="option" value="login" onclick="toggleForms()">
+                <label for="login">Login (I already have an account)</label><br>
+                <input type="radio" id="register" name="option" value="register" onclick="toggleForms()">
+                <label for="register">Register (I do not have an account)</label>
+            </div>
+
+            <div id="loginForm" class="form-container">
+                <h2>Login</h2>
+                <form onsubmit="handleLogin(event)">
+                    <label for="loginEmail">Email:</label><br>
+                    <input type="text" id="loginEmail" name="loginEmail" required><br>
+                    <label for="loginPassword">Password:</label><br>
+                    <input type="password" id="loginPassword" name="loginPassword" required><br><br>
+                    <input type="submit" value="Login">
+                </form>
+            </div>
+
+            <div id="registerForm" class="form-container">
+                <h2>Register</h2>
+                <form onsubmit="handleRegister(event)">
+                    <label for="fullName">Full Name:</label><br>
+                    <input type="text" id="fullName" name="fullName" required><br>
+                    <label for="emailOrPhone">Email or Phone Number:</label><br>
+                    <input type="text" id="emailOrPhone" name="emailOrPhone" required><br>
+                    <label for="registerPassword">Password:</label><br>
+                    <input type="password" id="registerPassword" name="registerPassword" required><br><br>
+                    <input type="submit" value="Register">
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <footer id="loooo">
+    </footer>
+
+    <script>
+        const users = JSON.parse(localStorage.getItem('users')) || {};
+
+        function toggleForms() {
+            var loginForm = document.getElementById('loginForm');
+            var registerForm = document.getElementById('registerForm');
+            var loginRadio = document.getElementById('login');
+            var registerRadio = document.getElementById('register');
+            if (loginRadio.checked) {
+                loginForm.style.display = 'block';
+                registerForm.style.display = 'none';
+            } else if (registerRadio.checked) {
+                loginForm.style.display = 'none';
+                registerForm.style.display = 'block';
+            } 
+        }
+
+        function handleLogin(event) {
+          event.preventDefault();
+          const email = document.getElementById("loginEmail").value;
+          const password = document.getElementById("loginPassword").value;
+
+          if (users[email] && users[email].password === password) {
+            localStorage.setItem("loggedInUser", JSON.stringify({ 
+              email: email, 
+              fullName: users[email].fullName 
+            }));
+
+            alert("Login Successful!");
+            window.location.href = "index.html"; 
+          } else {
+            alert("Invalid email or password.");
+          }
+        }
+
+        function handleRegister(event) {
+            event.preventDefault();
+            const fullName = document.getElementById("fullName").value;
+            const emailOrPhone = document.getElementById("emailOrPhone").value;
+            const password = document.getElementById("registerPassword").value;
+
+            users[emailOrPhone] = { password: password, fullName: fullName };
+            localStorage.setItem('users', JSON.stringify(users));
+            
+            alert("Registration Successful! You can now login.");
+            document.getElementById('login').checked = true;
+            toggleForms();
+        }
+
+        window.onload = function() {
+          const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+          if (loggedInUser) {
+            window.location.href = "index.html"; 
+          }
+        };
+    </script>
+</body>
+</html>

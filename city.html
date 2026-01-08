@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUICK SHOPPING|HOME PAGE</title>
+    
+    <link rel="stylesheet" href="main.css">   
+</head>
+<body>
+    <header>
+        <h1>trial</h1>
+        <h1>QUICK SHOPPING</h1>
+        <nav>
+            <div class="dropdown">
+                <a href="product.html">Product</a>
+                <div class="dropdown-content">
+                    <a href="shoes/shoes.html">Shoes</a>
+                    <a href="Electronics/electronics.html">Electronics</a>
+                    <a href="male clothes/male.html">Male Clothes</a>
+                    <a href="female clothes/female.html">Female Clothes</a>
+                </div>
+            </div>
+            <a href="about/about.html">About</a>
+            <a href="contact/contact.html">Contact</a>
+            <a href="register/register.html">Register</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section id="blog">
+        <h2>welcome quick shopping</h2>
+        <div class="blog-container">
+            <!-- Blog post for furniture -->
+            <div class="blog-post">
+                <img src="picha/furniture.jpeg" alt="Blog Post 3">
+                <h3>funiture</h3>
+                <a href="funiture/funiture.html" class="read-more">view </a>
+            </div>
+            <!-- Blog post for shoes -->
+            <div class="blog-post">
+                <img src="picha/shoe.jpeg" alt="Blog Post 2">
+                <h3>shoes</h3>
+                <a href="shoes/shoes.html" class="read-more">view </a>
+            </div>
+            <!-- Blog post for electronics -->
+            <div class="blog-post">
+                <img src="picha/h17.jpg" alt="Blog Post 3">
+                <h3>Electronics</h3>
+                <a href="Electronics/electronics.html" class="read-more">view</a>
+            </div>
+            <!-- Blog post for male clothes -->
+            <div class="blog-post" style="height: 250px;">
+                <img src="male clothes/m3.jpeg" alt="Blog Post 3">
+                <h3>Male clothes</h3>
+                <a href="male clothes/male.html" class="read-more">view</a>
+            </div>
+            <!-- Blog post for female clothes -->
+            <div class="blog-post">
+                <img src="female clothes/f14.jpeg" alt="Blog Post 3">
+                <h3>Female clothes</h3>
+                <a href="female clothes/female.html" class="read-more">view</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Section for displaying product list -->
+        <section id="product-list" class="product-list"></section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: 0753002147</p>
+                <p>Email: jacobmwansambe1@gmail.com</p>
+                <p>Address: P.O. BOX 2, Tukuyu, Mbeya</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fa fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fa fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="product.html">Shop</a>
+                <a href="about/about.html">About</a>
+                <a href="contact/contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Your Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Array of product objects
+        const products = [
+            { id: 1, name: "mouse", price: 20.00, description:  "mouse 1", image: "picha/mouse.jpeg"},
+            { id: 2, name: "shoes", price: 15.00, description: "Description of Product 2", image: "picha/shoe.jpeg" },
+            { id: 3, name: "radio", price: 20.00, description: "Description of Product 3", image: "picha/radio.jpeg" },
+            { id: 4, name: "sofa", price: 20.00, description: "Description of Product 3", image: "picha/sofa.jpeg" },
+            { id: 5, name: "clock", price: 20.00, description: "Description of Product 3", image: "picha/saa.jpeg" },
+            { id: 6, name: "television", price: 20.00, description: "Description of Product 3", image: "picha/television.jpeg" },
+            { id: 6, name: "tshirt", price: 20.00, description: "Description of Product 3", image: "picha/tshirt.jpeg" },
+            { id: 6, name: "stopwatch", price: 20.00, description: "Description of Product 3", image: "picha/h19.jpg" },
+            { id: 6, name: "headphone", price: 20.00, description: "Description of Product 3", image: "picha/h23.jpg" },
+            { id: 6, name: "mchele", price: 20.00, description: "Description of Product 3", image: "picha/mchele.jpeg" },
+            { id: 6, name: "kitanda", price: 20.00, description: "Description of Product 3", image: "picha/kitanda.jpeg" },
+        ];
+
+        // Get cart from local storage or create a new empty array if not found
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+        // Function to render product list
+        function renderProducts(productList) {
+            // Get the product list element from the DOM
+            const productListElement = document.getElementById('product-list');
+            // Clear the current content of the product list
+            productListElement.innerHTML = '';
+            // Loop through each product in the productList array
+            productList.forEach(product => {
+                // Create a new div element for the product item
+                const productItem = document.createElement('div');
+                // Set the class of the div element
+                productItem.className = 'product-item';
+                // Set the innerHTML of the div element to include product details
+                productItem.innerHTML = `
+                    <img src="${product.image}" alt="${product.name}">
+                    <h3>${product.name}</h3>
+                    <p>$${product.price.toFixed(2)}</p>
+                    <a href="detail.html?id=${product.id}">View more</a>
+                    <button onclick="addToCart(${product.id})">Add in Cart</button>
+                `;
+                // Append the product item to the product list element
+                productListElement.appendChild(productItem);
+            });
+        }
+
+        // Function to add a product to the cart
+        function addToCart(productId) {
+            // Find the product in the products array by its id
+            const product = products.find(p => p.id === productId);
+            // Add the product to the cart array
+            cart.push(product);
+            // Update the cart count display
+            updateCartCount();
+            // Save the updated cart to local storage
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+
+        // Function to update the cart count display
+        function updateCartCount() {
+            // Get the cart count element from the DOM
+            const cartCount = document.getElementById('cart-count');
+            // Set the text content of the cart count element to the length of the cart array
+            cartCount.textContent = cart.length;
+        }
+
+        // Function to search products based on user input
+        function searchProducts() {
+            // Get the search term from the search input element
+            const searchTerm = document.getElementById('search-input').value.toLowerCase();
+            // Filter the products array to include only products that match the search term
+            const filteredProducts = products.filter(product => product.name.toLowerCase().includes(searchTerm));
+            // Render the filtered products
+            renderProducts(filteredProducts);
+        }
+
+        // Initial function calls to update cart count and render products
+        updateCartCount();
+        renderProducts(products);
+    </[_{{{CITATION{{{_1{](https://github.com/EleanorEllingson/web-dev/tree/b2f2a382e77a20fd6895677c8b8f402ac4bae352/7-bank-project%2F1-template-route%2Ftranslations%2FREADME.ko.md)[_{{{CITATION{{{_2{](https://github.com/kevincook117/americanexorcist/tree/8e0a8439787b3b8b876a621bc6cb2e4796de385d/includes%2Fheader.php)

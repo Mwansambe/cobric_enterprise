@@ -1,0 +1,77 @@
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    
+    color: rgb(23, 7, 7);
+    padding: 20px;
+    
+    background-size: cover;
+    background-position: relative;
+    background-repeat: no-repeat;
+    width: 100%;
+    
+}
+.footer-container img{
+    height: 90%;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 10px;
+}
+
+.footer-section h4 {
+    margin-bottom: 15px;
+}
+
+.footer-section a {
+    display: block;
+    color: rgb(29, 1, 1);
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    background-color: #94afa3;
+    color: rgb(132, 11, 11);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* Media Queries for responsiveness */
+
+@media (max-width: 768px) {
+  .container {
+      width: 90%; /* Adjust container width for smaller screens */
+  }
+
+  h1 {
+      font-size: 24px; /* Adjust heading size for smaller screens */
+  }
+
+  .footer-section {
+      display: flex;
+      flex-direction: column; /* Stack footer sections on small screens */
+      margin-bottom: 10px; /* Add some spacing between sections */
+      background-position: relative;
+  }
+}
+@media(min-width: 992px){
+  .footer-section{
+    background-position: relative;
+
+  }
+  .footer-container, .footer-container{
+    background-position: relative;
+  }
+}
+  

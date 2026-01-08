@@ -1,0 +1,19 @@
+ QUICK SHOPPING
+
+This project is a simple web-based shopping platform that allows users to browse products, register and log in, add items to a cart, and view product details.
+
+Features
+
+1. Home Page: Displays a welcome message and links to various product categories.
+2. Registration and Login: Allows users to register and log in using a simple form with local storage.Product List**: Displays a list of products with images, names, prices, and descriptions. Users can add items to the cart.
+3. Navigation: Includes links to various sections of the site, such as the product page, about page, contact page, and cart.
+
+ Technologies Used
+
+1. HTML: Markup language for structuring the web page.
+2. CSS: Stylesheets for designing the layout and appearance.
+3. JavaScript: Client-side scripting for interactivity and local storage management.
+4. Local Storage: Used to store user data and cart items locally.
+
+
+

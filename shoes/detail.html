@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .product-details {
+            padding: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        .product-details img {
+            max-width: 100%;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        .product-details h2 {
+            margin: 10px 0;
+        }
+
+        .product-details p {
+            margin: 10px 0;
+        }
+
+        .product-details button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .product-details button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Product Details</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+    <main>
+        <div class="product-details" id="product-details"></div>
+    </main>
+    <script>
+      const products = [
+      { id: 1, name: "rubber", price: 20.00, description:  "white", image: "s1.jpeg", material: " ", size: " "},
+            { id: 2, name: "rubber",  price: 1345.00, description: "white", image: "s2.jpeg", material: " ", size: " "},
+            { id: 3, name: "rubber", price: 34320.00, description: "white", image: "s3.jpeg", material: " ", size: " "},
+            { id: 4, name: "shoe", price: 2340.00, description: "white", image: "s4.jpeg", material: " ", size: " "},
+            { id: 5, name: "shoe", price: 43420.00, description: "color: grey", image: "s5.jpeg", material: " ", size: " "},
+            { id: 6, name: "shoes", price: 2420.00, description: "color: white", image: "s6.jpeg", material: " ", size: " "},
+            { id: 7, name: "school shoes", price: 22340.00, description: "color:black", image: "s7.jpeg", material: " ", size: " "},
+            { id: 8, name: "shoes", price: 34420.00, description: "color: white", image: "s8.jpeg", material: " ", size: " "},
+            { id: 9, name: "shoes", price: 200000.00, description: "size: ", image: "s9.jpeg", material: " ", size: " "},
+            { id: 10, name: "shoes", price: 243440.00, description: "size: ", image: "s10.jpeg", material: " ", size: " "},
+            { id: 11, name: "shoes", price: 29000.00, description: "size: ", image: "s11.jpeg", material: " ", size: " "},
+            { id: 12, name: "shoes", price: 22.00, description: "size", image: "s12.jpeg", material: " ", size: " "},
+            { id: 13, name: "shoes", price:890.00, description: "color:", image: "s13.jpeg", material: " ", size: " "},
+            { id: 14,name: "shoes", price:343.00, description: "size: 26", image: "s14.jpeg", material: " ", size: " "},
+            { id: 15,name: "shoes", price:345.00, description: "size: 34", image: "s15.jpeg", material: " ", size: " "},
+            { id: 16,name: "shoes", price:340.00, description: "size: 21", image: "s16.jpeg", material: " ", size: " "},
+            { id: 17,name: "shoes", price:450.00, description: "color: yellow", image: "s17.jpeg", material: " ", size: " "},
+            { id: 18,name: "shoes", price:345.00, description: "color: green", image: "s18.jpeg", material: " ", size: " "},
+            { id: 19,name: "shoes", price:350.00, description: "color: white", image: "s19.jpeg", material: " ", size: " "},
+            { id: 20,name: "shoes", price:356.00, description: "color:white ", image: "s20.jpeg", material: " ", size: " "},
+            { id: 21,name: "shoes", price: 20.00, description: "color: black", image: "s21.jpeg", material: " ", size: 23},
+    
+];
+
+        // **Extracting Product ID from URL**
+
+const urlParams = new URLSearchParams(window.location.search);
+
+// This line creates a new URLSearchParams object. It parses the query string (the part of the URL after the '?') and makes it easier to work with the key-value pairs there.
+
+const productId = parseInt(urlParams.get('id'));
+
+// This line retrieves the value of the 'id' parameter from the URL search params.
+// 1. It uses 'urlParams.get('id')' to get the value associated with the key 'id' in the query string.
+// 2. The 'parseInt' function then converts the retrieved value (which might be a string) to an integer, assuming the product ID is a number.
+
+const product = products.find(p => p.id === productId);
+
+// This line finds the product object that matches the extracted product ID.
+// 1. It uses the 'find' method on the 'products' array.
+// 2. The 'find' method takes a callback function (p => p.id === productId) that checks if the product's 'id' property matches the 'productId' variable.
+// 3. If a match is found, the 'find' method returns the corresponding product object. If no match is found, it returns 'undefined'.
+
+        function renderProductDetails() {
+  if (product) // Check if the product was found in the 'products' array
+   {
+    // Get the HTML element where the product details will be displayed
+    const productDetails = document.getElementById('product-details');
+
+     // Display the product image 
+     //*  Display the product price formatted with 2 decimal places p>$${product.price.toFixed(2)}</p>*/
+     
+    productDetails.innerHTML = `
+      <img src="${product.image}" alt="${product.name}">
+      <h2>${product.name}</h2>
+
+      
+      <p>$${product.price.toFixed(2)}</p>
+     
+      <p>${product.description}</p>
+
+      <h3>Specifications</h3>
+      <ul>
+        <li>Material: ${product.material}</li> 
+        <li>Size: ${product.size}</li> 
+      </ul>
+
+      <button onclick="addToCart(${product.id})">Add to Cart</button>
+    `; 
+
+
+    
+  } else { 
+                alert('Product not found.');
+                 // Redirect the user to the home page
+                window.location.href = 'index.html';
+            }
+        }
+
+
+        
+        // **Shopping Cart Functionality**
+
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+// This line initializes the 'cart' variable. It first tries to:
+// 1. Parse the data stored in localStorage under the key 'cart' using JSON.parse().
+// 2. If no data is found in localStorage or it's not valid JSON, it assigns an empty array '[]' to the 'cart' variable using the logical OR (||) operator.
+
+function addToCart(productId) {
+  const product = products.find(p => p.id === productId);
+
+  // This function takes a 'productId' as input.
+  // 1. It uses the 'find' method on the 'products' array to find the product object that matches the provided 'productId'.
+  // 2. The 'find' method takes a callback function (p => p.id === productId) that checks if the product's 'id' property matches the given 'productId'.
+
+  cart.push(product);
+
+  // This line adds the found product object to the 'cart' array using the 'push' method.
+
+  localStorage.setItem('cart', JSON.stringify(cart));
+
+  // This line updates localStorage with the current state of the 'cart' array.
+  // 1. It uses 'localStorage.setItem' to store data under the key 'cart'.
+  // 2. The value being stored is the 'cart' array converted to a JSON string using 'JSON.stringify()'. This is because localStorage can only store strings.
+
+  alert('Product added to cart!');
+
+  // This line displays an alert message to the user indicating the product has been added to the cart.
+}
+
+// Call the renderProductDetails function to populate the product details on page load
+renderProductDetails();
+    </script>
+</body>
+</html>

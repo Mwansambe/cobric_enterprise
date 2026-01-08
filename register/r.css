@@ -1,0 +1,186 @@
+/* General Styles */
+body {
+    font-family: 'Times New Roman', Times, serif; /* Sets the font for the entire body */
+    text-align: center; /* Centers text alignment */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+    padding-bottom: 60px; /* Adds padding to the bottom to create space for the footer */
+}
+
+.container {
+    background-color: white; /* Sets background color of the container */
+    padding: 20px; /* Adds padding inside the container */
+    border-radius: 10px; /* Rounds the corners of the container */
+    box-shadow: 0 0 10px rgba(43, 3, 239, 0.1); /* Adds a subtle shadow around the container */
+    width: 300px; /* Sets the width of the container */
+    margin: auto; /* Centers the container horizontally */
+    text-align: left; /* Aligns text to the left inside the container */
+}
+
+.form-container {
+    display: none; /* Hides the form containers by default */
+}
+
+label, input {
+    display: block; /* Makes labels and inputs block elements */
+    width: 100%; /* Sets the width of labels and inputs to 100% */
+    margin: 10px 0; /* Adds margin above and below labels and inputs */
+}
+
+input[type="text"], input[type="password"] {
+    padding: 10px; /* Adds padding inside the input fields */
+    border: 2px solid #07c073; /* Sets the border color and width of the input fields */
+    border-radius: 10px; /* Rounds the corners of the input fields */
+    color: rgb(65, 65, 119); /* Sets the text color inside the input fields */
+}
+
+input[type="submit"] {
+    background-color: #4CAF50; /* Sets the background color of the submit button */
+    color: rgb(17, 3, 39); /* Sets the text color of the submit button */
+    padding: 10px; /* Adds padding inside the submit button */
+    border: none; /* Removes the border from the submit button */
+    border-radius: 5px; /* Rounds the corners of the submit button */
+    cursor: pointer; /* Changes the cursor to a pointer when hovering over the submit button */
+}
+
+input[type="submit"]:hover {
+    background-color: rgba(0, 255, 0, 0.7); /* Changes background color on hover */
+    color: white; /* Changes text color on hover */
+    letter-spacing: 0.3rem; /* Adds letter spacing on hover */
+    text-shadow: 3px 3px rgba(91, 96, 90, 0.5); /* Adds a text shadow on hover */
+    
+   
+}
+
+input[type="submit"]:active {
+    background-color: rgb(49, 28, 119); /* Changes background color when active */
+    color: white; /* Changes text color when active */
+    font-weight: bold; /* Makes text bold when active */
+    border-color: azure; /* Changes border color when active */
+}
+
+.radio-container {
+    margin-bottom: 20px; /* Adds margin below the radio container */
+}
+
+.group {
+    display: flex; /* Uses flexbox for layout */
+    justify-content: center; /* Centers items horizontally */
+    align-items: center; /* Centers items vertically */
+    min-height: 100vh; /* Sets minimum height to 100% of the viewport height */
+    background-color: aliceblue; /* Sets the background color */
+}
+
+#hhhh {
+    color: #f3f8f4; /* Sets the text color */
+    background-color: black !important; /* Sets the background color (important overrides other styles) */
+}
+
+h1 {
+    font-size: 32px; /* Sets the font size */
+    font-family: "Arbutus", serif; /* Sets the font family */
+    text-shadow: 3px 3px rgb(177, 191, 205); /* Adds a shadow to the text */
+    margin-top: 2rem; /* Adds margin above */
+    margin-bottom: 2rem; /* Adds margin below */
+}
+
+input[type="text"], input[type="password"]:hover {
+    padding: 10px; /* Adds padding inside the input fields */
+    border: 2px solid #1ad688; /* Changes the border color on hover */
+    border-radius: 10px; /* Rounds the corners of the input fields */
+    color: rgb(65, 65, 119); /* Sets the text color */
+}
+
+/* Footer Styles */
+.footer-container {
+    display: flex; /* Uses flexbox for layout */
+    justify-content: space-between; /* Distributes space between items */
+    color: rgb(23, 7, 7); /* Sets the text color */
+    padding: 20px; /* Adds padding inside the footer container */
+    background-size: cover; /* Ensures background covers the entire container */
+    background-position: relative; /* Sets the background position */
+    background-repeat: no-repeat; /* Prevents background from repeating */
+    width: 100%; /* Sets the width to 100% */
+}
+
+.footer-container img {
+    height: 90%; /* Sets the height of images inside the footer */
+}
+
+.footer-section {
+    flex: 1; /* Allows sections to flex equally */
+    padding: 10px; /* Adds padding inside the footer sections */
+}
+
+.footer-section h4 {
+    margin-bottom: 15px; /* Adds margin below the headings */
+}
+
+.footer-section a {
+    display: block; /* Makes links block elements */
+    color: rgb(29, 1, 1); /* Sets the link color */
+    text-decoration: none; /* Removes underline from links */
+    margin-bottom: 8px; /* Adds margin below links */
+}
+
+.footer-section a:hover {
+    text-decoration: underline; /* Adds underline on hover */
+}
+
+.footer-bottom {
+    text-align: center; /* Centers text */
+    background-color: #94afa3; /* Sets background color */
+    color: rgb(132, 11, 11); /* Sets text color */
+    padding: 10px; /* Adds padding inside */
+    margin-top: 20px; /* Adds margin above */
+    background-image: radial-gradient(red 5%, yellow 15%, green 60%);
+
+}
+
+.footer-bottom p {
+    margin: 0; /* Removes margin */
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .container {
+        width: 90%; /* Sets the container width to 90% on smaller screens */
+    }
+
+    h1 {
+        font-size: 24px; /* Reduces font size for h1 on smaller screens */
+    }
+
+    .footer-section {
+        display: flex; /* Uses flexbox for layout */
+        flex-direction: column; /* Stacks footer sections vertically */
+        margin-bottom: 10px; /* Adds margin below sections */
+        background-position: relative; /* Sets the background position */
+        height: auto; /* Adjusts height automatically */
+    }
+
+    .footer-container {
+        flex-direction: column; /* Stacks footer sections vertically */
+        align-items: center; /* Centers items */
+
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 95%; /* Sets the container width to 95% on very small screens */
+    }
+
+    h1 {
+        font-size: 20px; /* Further reduces font size for h1 on very small screens */
+    }
+
+    .footer-section {
+        width: 100%; /* Sets the width to 100% */
+    }
+
+    .footer-container {
+        flex-direction: column; /* Stacks footer sections vertically */
+        align-items: center; /* Centers items */
+    }
+}

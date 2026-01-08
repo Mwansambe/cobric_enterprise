@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUICK SHOPPING | Product Page</title>
+    <link rel="stylesheet" href="home/h.css">
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 150px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding-right: 30px;
+            font-size: 20px;
+        }
+
+        /* Main Section Styles */
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 20px;
+        }
+
+        .product-item {
+            background-color: white;
+            border: 2px solid white;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 20px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .product-item img {
+            max-width: 100%;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        .product-item h3 {
+            margin: 10px 0;
+        }
+
+        .product-item p {
+            margin: 5px 0;
+        }
+
+        .product-item a {
+            display: block;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            transition: background-color 2s;
+        }
+
+        .product-item a:hover {
+            background-color: #0056b3;
+        }
+
+        .product-item button {
+            display: block;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+            transition: background-color 2s;
+            transition: font-weight 2s;
+
+        }
+
+        .product-item button:hover {
+            background-color: #267938;
+            font-weight: bold;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: white;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .footer-section {
+            margin: 20px;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 10px;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgb(31, 4, 4);
+            text-decoration: none;
+            margin-bottom: 5px;
+        }
+
+
+        .product-categories {
+    display: flex; 
+    justify-content: center; 
+    margin-bottom: 20px; 
+}
+@media only screen and(max-width: 600px)
+
+{
+    #123345mxncvklfglk{
+        display: none;
+        color: blue !important;
+
+}
+}
+    
+
+
+
+
+
+    </style>
+
+
+
+
+</head>
+<body>
+    <!-- Header Section -->
+    <header style="	height: 5%;">
+        <h1 id="123345mxncvklfglk">QUICK SHOPPING</h1>
+        <nav>
+            <a href="index.html" title="move to home page">Home</a>
+            <a href="about/about.html">About</a>
+            <a href="contact/contact.html">Contact</a>
+            <a href="register/register.html">Register</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>`
+
+
+    <div class="product-categories">
+        <a href="funiture/funiture.html" title="move to funiture">Furniture</a>
+        <a href="Electronics/electronics.html" title="move to electronics">Electronics</a>
+        <a href="shoes/shoes.html" title="move to shoes">Shoes</a>
+        <a href="female clothes/female.html" title="move to female clothes">female clothes</a> 
+        <a href="male clothes/male.html" title="move to male clothes">male clothes</a> 
+    </div>
+
+
+
+
+    <!-- Product List Section     -->
+     <!--product will be displayed here-->
+    <main>
+        <section id="product-list" class="product-list"></section>
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: 0753002147</p>
+                <p>Email: jacobmwansambe1@gmail.com</p>
+                <p>Address: P.O. BOX 2, Tukuyu, Mbeya</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fa fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fa.fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="product.html">Shop</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; quick shopping. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Section -->
+    <script>
+        const products =
+         [
+            { id: 1, name: "Furniture", price: 20.00, description: "Furniture description", image: "picha/furniture.jpeg" },
+            { id: 2, name: "Shoes", price: 15.00, description: "Shoes description", image: "picha/shoe.jpeg" },
+            { id: 3, name: "Radio", price: 20.00, description: "Radio description", image: "picha/radio.jpeg" },
+            { id: 4, name: "Sofa", price: 20.00, description: "Sofa description", image: "picha/sofa.jpeg" },
+            { id: 5, name: "Clock", price: 20.00, description: "Clock description", image: "picha/saa.jpeg" },
+            { id: 6, name: "Television", price: 20.00, description: "Television description", image: "picha/television.jpeg" },
+            { id: 7, name: "T-shirt", price: 20.00, description: "T-shirt description", image: "picha/tshirt.jpeg" },
+            { id: 8, name: "Stopwatch", price: 20.00, description: "Stopwatch description", image: "picha/h19.jpg" },
+            { id: 9, name: "Headphone", price: 20.00, description: "Headphone description", image: "picha/h23.jpg" },
+            { id: 10, name: "Rice", price: 20.00, description: "Rice description", image: "picha/mchele.jpeg" },
+            { id: 11, name: "Bed", price: 20.00, description: "Bed description", image: "picha/kitanda.jpeg" }
+        ];
+
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+        function renderProducts(productList)
+         {
+            const productListElement = document.getElementById('product-list');
+            productListElement.innerHTML = '';
+            productList.forEach(product => {
+                const productItem = document.createElement('div');
+                productItem.className = 'product-item';
+
+                productItem.innerHTML = `
+                    <img src="${product.image}" alt="${product.name}">
+                    <h3>${product.name}</h3>
+                    <p>$${product.price.toFixed(2)}</p>
+                    <a href="detail.html?id=${product.id}">View</a>
+                    <button onclick="addToCart(${product.id})">Add to Cart</button>
+                `;
+                productListElement.appendChild(productItem);
+            });
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            cart.push(product);
+            updateCartCount();
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+
+        function updateCartCount() {
+            const cartCount = document.getElementById('cart-count');
+            cartCount.textContent = cart.length;
+        }
+
+        updateCartCount();
+        renderProducts(products);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+    <script src="home/all.js"></script>
+</body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../home/h.css">
+    <title>About Us</title>
+    <style>
+        body {
+            width: 100%;
+            background-color: white;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        #about {
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+
+        #about h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: green;
+        }
+
+        .about-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .about-image {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .about-image img {
+            width: 80%;
+            border-radius: 10px;
+            height: 70%;
+        }
+
+        .about-content {
+            flex: 2;
+            padding: 20px;
+            text-align: left;
+        }
+
+        .about-content h3 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            color: rgb(12, 160, 106);
+        }
+
+        .about-content p {
+            font-size: 1em;
+            color: black;
+            font-weight: bold;
+            word-spacing: 0.1em;
+            margin-bottom: 15px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            background-color: white;
+            color: black;
+            padding: 20px;
+        }
+
+        .footer-section {
+            flex: 1;
+            padding: 10px;
+        }
+
+        header {
+            height: 2%;
+        }
+
+        #main {
+            display: flex;
+
+        }
+
+        #dedicated {
+            background-image: radial-gradient(green, green, green);
+            background-color: aquamarine;
+            width: 80px;
+            height: 50px;
+            white-space: nowrap;
+            overflow: hidden;
+            font-size: 1.2em;
+            text-align: center;
+            transition: width 2s;
+            color: white;
+            animation-name: this;
+            animation-duration: 5sec;
+        }
+
+        #dedicated {
+            text-wrap: nowrap;
+            width: 270px;
+        }
+
+        #dedicated {
+            border-radius: 10px;
+            background-color: red;
+            position: relative;
+            animation-name: this;
+            animation-duration: 15s;
+            animation-iteration-count: 100;
+            animation-direction: reverse;
+            animation-direction: alternate-reverse;
+            animation-timing-function: linear;
+        }
+
+        @keyframes this {
+            0% {
+                left: 0px;
+                top: 0px;
+            }
+
+            25% {
+                left: 900px;
+                top: 0px;
+            }
+        }
+
+        #lele {
+            display: flex;
+        }
+
+        #lele img {
+
+            border: 2px solid rgb(158, 121, 22);
+            margin-left: 10px;
+            opacity: 0.9;
+            padding-bottom: 1%;
+
+        }
+
+        #lele img:hover {
+            opacity: 1;
+        }
+
+        #lele {
+
+            justify-content: space-around;
+            text-align: center;
+            color: green;
+            font-size: 1.7em;
+            font-weight: bold;
+            animation: hello;
+
+            transition: color 2s;
+        }
+
+        #lele p:hover {
+            color: blue;
+        }
+
+        @keyframes hello {}
+
+
+
+
+
+        #lele img,
+        .delivering img,
+        #hale img,
+        #shoe img,
+        #male img,
+
+        #funi img {
+            border-radius: 50%;
+            background-color: aquamarine;
+            transition: transform 0.1s linear;
+        }
+
+        .about-image img:hover,
+        #lele img:hover,
+        .delivering img:hover,
+        #hale img:hover,
+        #shoe img:hover,
+        #male img:hover,
+        #funi img:hover {
+            animation: twist 5s 1;
+        }
+
+        @keyframes twist {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-1mm);
+            }
+
+            100% {
+                transform: translateY(1mm);
+            }
+        }
+
+
+
+
+        body {
+            width: 100%;
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Mobile Devices (max-width: 600px) */
+        @media only screen and (max-width: 600px) {
+            #about {
+                padding: 20px 10px;
+            }
+
+            #about h2 {
+                font-size: 1.5em;
+            }
+
+            .about-container {
+                flex-direction: column;
+            }
+
+            .about-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .about-content h3 {
+                font-size: 1.2em;
+            }
+
+            .about-content p {
+                font-size: 0.9em;
+            }
+
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-section {
+                padding: 10px 0;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+
+            header h1 {
+                font-size: 1.2em;
+            }
+
+            #lele {
+                flex-direction: column;
+            }
+
+            #lele img {
+                width: 50%;
+                margin: 10px 0;
+                border-radius: 0%;
+                height: 20%;
+            }
+
+            #shoe im {
+                height: 5%;
+            }
+        }
+
+        /* Tablets (min-width: 601px) and (max-width: 992px) */
+        @media only screen and (min-width: 601px) and (max-width: 992px) {
+            #about {
+                padding: 30px 15px;
+            }
+
+            #about h2 {
+                font-size: 2em;
+            }
+
+            .about-container {
+                flex-direction: column;
+            }
+
+            .about-image img {
+                width: 90%;
+                height: auto;
+            }
+
+            .about-content h3 {
+                font-size: 1.5em;
+            }
+
+            .about-content p {
+                font-size: 1em;
+            }
+
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-section {
+                padding: 10px 0;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            header h1 {
+                font-size: 1.5em;
+            }
+
+            #lele {
+                flex-direction: column;
+            }
+
+            #lele img {
+                width: 70%;
+                margin: 10px 0;
+                border-radius: 0px;
+            }
+        }
+
+        /* Large Devices (min-width: 993px) */
+        @media only screen and (min-width: 993px) {
+            #about {
+                padding: 40px 20px;
+            }
+
+            #about h2 {
+                font-size: 2.5em;
+            }
+
+            .about-container {
+                flex-direction: row;
+            }
+
+            .about-image img {
+                width: 80%;
+                height: 70%;
+            }
+
+            .about-content h3 {
+                font-size: 1.8em;
+            }
+
+            .about-content p {
+                font-size: 1em;
+            }
+
+            .footer-container {
+                flex-direction: row;
+            }
+
+            .footer-section {
+                padding: 10px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 0 10px;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+
+            #lele {
+                flex-direction: row;
+            }
+
+            #lele img {
+                width: 10%px;
+
+                margin: 0 5px;
+                outline: 3px solid goldenrod;
+            }
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+    <header>
+        <h1>QUICK SHOPPING</h1>
+        <nav>
+            <div class="dropdown">
+
+                <a href="../product.html">Product</a>
+                <div class="dropdown-content">
+                    <a href="../shoes/shoes.html">Shoes</a>
+                    <a href="../Electronics/electronics.html">Electronics</a>
+                    <a href="../male clothes/male.html">Male Clothes</a>
+                    <a href="../female clothes/female.html">Female Clothes</a>
+                </div>
+            </div>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="../register/register.html">Register</a>
+            <a href="../cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <div id="dedicated">
+            <p>welcome to quick shopping</p>
+        </div>
+        <h2>About Us</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img name="slide" width="500" height="500" id="slid">
+            </div>
+            <div class="about-content">
+                <h3>Welcome to Our E-commerce Store!</h3>
+                <p>At Quick shopping we are committed to providing the best products and services to our customers. Our
+                    journey began in 2024, and since then, we have been dedicated to delivering high-quality items
+                    across various categories. Our mission is to make online shopping easy, convenient, and enjoyable
+                    for everyone.</p>
+                <p>Thank you for choosing quick shopping. We look forward to serving you and making your shopping
+                    journey exceptional.</p>
+            </div>
+        </div>
+    </section>
+    <h1 style="color: rgb(19, 161, 19); text-align: center;">product we offer</h1>
+    <div id="lele" class="high">
+        <span>
+
+            <div id="1d" class="delivering">
+                <p>electronics</p>
+                <a href="../Electronics/electronics.html"><img src="electronics1.jpeg" width="300px" height="300px"></a>
+            </div>
+
+            <div id="hale">
+                <P>female clothes</P>
+                <a href="../female clothes/female.html"><img src="female clothes.jpeg" width="300px" height="300px"></a>
+            </div>
+        </span>
+
+        <span>
+
+            <div id="shoe">
+                <p>shoes</p>
+                <a href="../shoes/shoes.html"><img src="shoes.jpeg" width="300px" height="300px"></a>
+
+            </div>
+
+            <div id="male">
+                <p>male clothes</p>
+                <a href="../male clothes/male.html"><img src="male clothes.jpeg" width="300px" height="300px"></a>
+            </div>
+        </span>
+
+        <div id="funi">
+            <p>funiture</p>
+            <a href="../funiture/funiture.html"><img src="funiture.jpeg" width="300px" height="300px"></a>
+        </div>
+    </div>
+
+    <div id="dedicated">
+        <p>quality product</p>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: 0753002147</p>
+                <p>Email: appleinveters@gmail.com</p>
+                <p>Address: P.O. BOX 2, Tukuyu, Mbeya</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fa fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fa fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../index.html">Home</a>
+                <a href="../product.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="../contact/contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 quick shopping. All rights reserved.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 quick shopping. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="a.js"></script>
+
+
+</body>
+
+</html>

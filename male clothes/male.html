@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUICK SHOPPING</title>
+    <link rel="stylesheet" href="../home/h.css">
+    <link rel="stylesheet" href="../main.css">
+    <style>
+        header{
+        height: 1.5%;
+       } 
+    </style>
+</head>
+<body>
+    <header>
+        <h1>FUNITURE STORE</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../about/about.html">About</a>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="../register/register.html">Register</a>
+            <a href="../cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+
+    <div class="product-categories">
+        <a href="../funiture/funiture.html" title="move to funiture">Furniture</a>
+        <a href="../Electronics/electronics.html" title="move to electronics">Electronics</a>
+        <a href="../shoes/shoes.html" title="move to shoes">Shoes</a>
+        <a href="../female clothes/female.html" title="move to female clothes">female clothes</a> 
+        <a href="../male clothes/male.html"style="color: blue; border-bottom: 2px solid blue;"><b>male clothes</b></a> 
+    </div>
+
+
+
+
+
+
+
+    <div class="search-bar">
+        <input type="text" id="search-input" placeholder="Search for products...">
+      <!--alls the function for searching product-->
+
+        <button onclick="searchProducts()">Search</button>
+    </div>
+
+    <main>
+        <!--for dispaying product list-->
+        <section id="product-list" class="product-list"></section>
+    </main>
+
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: 0753002147</p>
+                <p>Email: jacobmwansambe1@gmail.com</p>
+                <p>Address: P.O. BOX 2, Tukuyu, Mbeya</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fa fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fa fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa fa-twitter"></i> Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../index.html">Home</a>
+                <a href="../product.html">Shop</a>
+               
+                <a href="../about/about.html">About</a>
+                <a href="../contact/contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                
+                <a href="#">Terms of Service</a>
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 quick shopping. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="m.js">
+        
+    </script>
+    <script src="../home/all.js"></script>
+</body>
+</html>

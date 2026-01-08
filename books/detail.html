@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .product-details {
+            padding: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        .product-details img {
+            max-width: 100%;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        .product-details h2 {
+            margin: 10px 0;
+        }
+
+        .product-details p {
+            margin: 10px 0;
+        }
+
+        .product-details button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .product-details button:hover {
+            background-color: #0056b3;
+        }
+        h1{
+            color: yellow;
+        }
+        div{
+            background-color: rgb(106, 160, 207);
+        }
+        
+       #jumama {
+  width: 100%;
+  height: 50px;
+  background-color: red;
+  animation-name: example;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes example {
+  from {background-color: rgb(169, 67, 67);}
+  to {background-color: rgb(193, 193, 63);}
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Product Details</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../cart.html">Cart</a>
+        </nav>
+    </header>
+    <main>
+        <div class="product-details" id="product-details"></div>
+        <div class="joshua" id="joshua"></div>
+        <button id="bit">click</button>
+    </main>
+    <p id="demo"></p>
+    <div id="jumama"></div>
+    <script src="detail.js">
+        
+    </script>
+    <script>
+        const div = document.querySelector('#bit');
+        function buttonClicked()
+        {
+            alert('button clicked');
+        }
+        button.addEventListerner('click', buttonClicked);
+
+
+
+
+       
+    </script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUICK SHOPPING | HOME PAGE</title>
+    <link rel="stylesheet" href="home/h.css">
+    <link rel="stylesheet" href="main.css">
+    <style>
+        h1 {
+            color: white;
+        }
+
+        h2 {
+            margin: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 150px;
+        }
+
+        nav {
+            position: relative;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding-right: 30px;
+            font-size: 20px;
+            position: relative;
+        }
+
+        nav .dropdown {
+            display: inline-block;
+        }
+
+        nav .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        nav .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f0f0f0;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        nav .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        nav .dropdown-content a:hover {
+            background-color: #d1ddb0;
+        }
+
+        nav .dropdown-content a:active {
+            background-color: lightblue;
+        }
+
+        .search-bar {
+            margin: 20px;
+            text-align: center;
+        }
+
+        .search-bar input[type="text"] {
+            width: 80%;
+            padding: 10px;
+            margin-right: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 20px;
+        }
+
+        .product-item {
+            background-color: white;
+            border: 2px solid white;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 20px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .product-item img {
+            max-width: 100%;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        .product-item h3 {
+            margin: 10px 0;
+        }
+
+        .product-item p {
+            margin: 5px 0;
+        }
+
+        .product-item a {
+            display: block;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .product-item a:hover {
+            background-color: #0056b3;
+        }
+
+        /* Footer Style */
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            color: rgb(23, 7, 7);
+            padding: 20px;
+            background-image: url('./products/proi/h27.jpg');
+            background-size: cover;
+            background-position: relative;
+            background-repeat: no-repeat;
+            width: 100%;
+        }
+
+        .footer-container img {
+            height: 90%;
+        }
+
+        .footer-section {
+            flex: 1;
+            padding: 10px;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 15px;
+        }
+
+        .footer-section a {
+            display: block;
+            color: rgb(29, 1, 1);
+            text-decoration: none;
+            margin-bottom: 8px;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            background-color: #94afa3;
+            color: rgb(132, 11, 11);
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+        }
+
+        /* Media Queries for Responsiveness */
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                /* Adjust container width for smaller screens */
+            }
+
+            h1 {
+                font-size: 24px;
+                /* Adjust heading size for smaller screens */
+            }
+
+            .footer-section {
+                display: flex;
+                flex-direction: column;
+                /* Stack footer sections on small screens */
+                margin-bottom: 10px;
+                /* Add some spacing between sections */
+                background-position: relative;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .footer-section {
+                background-position: relative;
+            }
+
+            .footer-container,
+            .footer-container {
+                background-position: relative;
+            }
+        }
+
+        /* Blog Section */
+        #blog {
+            background-color: #f9f9f9;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        #blog h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .blog-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .blog-post {
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 20%;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+            height: 15%;
+        }
+
+        .blog-post img {
+            width: 90%;
+            height: 60%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .blog-post h3 {
+            font-size: 1.5em;
+            margin-bottom: 2px;
+            color: #333;
+        }
+
+        /*
+        .blog-post p {
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 3px;
+        }
+        */
+
+        .blog-post .read-more {
+            color: #1b983a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .blog-post .read-more:hover {
+            text-decoration: underline;
+        }
+
+        #qua {
+            height: 300px !important;
+        }
+
+        .blog-post #qua img {
+            width: 90%;
+            height: 30% !important;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>QUICK SHOPPING <img src="logo.png" alt="Logo" style="height:50px; vertical-align: middle;"></h1>
+        <input type="text" placeholder="Search..." style="padding: 10px; margin: 10px;">
+        <a href="profile.html"><img src="user-icon.png" alt="User Profile" style="height:30px; vertical-align: middle;"></a>
+        <nav>
+            <div class="dropdown">
+                <a href="product.html">Product</a>
+                <div class="dropdown-content">
+                    <a href="shoes/shoes.html">Shoes</a>
+                    <a href="Electronics/electronics.html">Electronics</a>
+                    <a href="male clothes/male.html">Male Clothes</a>
+                    <a href="female clothes/female.html">Female Clothes</a>
+                </div>
+            </div>
+            <a href="about/about.html">About</a>
+            <a href="contact/contact.html">Contact</a>
+            <a href="register/register.html">Register</a>
+            <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section id="blog">
+        <h2>Welcome to Quick Shopping</h2>
+        <div class="blog-container">
+            <!-- Existing blog posts here -->
+
+            <!-- Featured Products -->
+            <div class="blog-post">
+                <img src="picha/featured-product.jpeg" alt="Featured Product">
+                <h3>Featured Product</h3>
+                <p>Check out our latest featured product for the best deals!</p>
+                <a href="featured/featured.html" class="read-more">view</a>
+            </div>
+
+            <!-- Customer Testimonials -->
+            <div class="blog-post">
+                <h3>Customer Testimonials</h3>
+                <p>"Quick Shopping is amazing! Fast delivery and great products!" - Jane Doe</p>
+                <p>"Excellent customer service and fantastic deals." - John Smith</p>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div class="blog-post">
+                <h3>Join Our Newsletter</h3>
+                <p>Subscribe to stay updated on the latest deals and offers!</p>
+                <input type="email" placeholder="Your email">
+                </div>
+                </body>
+                    </html>
